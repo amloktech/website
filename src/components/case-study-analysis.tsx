@@ -23,10 +23,10 @@ type Analysis = {
 };
 const analyses = analysisContent as Analysis[];
 const productReferences: Record<string, { label: string; href: string }> = {
-  'business-underwriting': { label: 'Underwriting methodology', href: 'https://docs.amlok.io/research/business-underwriting' },
-  'entity-graph': { label: 'Entity & relationship methodology', href: 'https://docs.amlok.io/research/entity-graph' },
+  'business-underwriting': { label: 'Underwriting methodology', href: 'https://docs.amlok.io/research/credit-models' },
+  'entity-graph': { label: 'Entity & relationship methodology', href: 'https://docs.amlok.io/research/entity-relationships' },
   monitoring: { label: 'Monitoring methodology', href: 'https://docs.amlok.io/research/monitoring' },
-  'data-foundations': { label: 'Data & evidence methodology', href: 'https://docs.amlok.io/research/data-foundations' },
+  'data-foundations': { label: 'Data & evidence methodology', href: 'https://docs.amlok.io/research/architecture' },
 };
 
 function ProjectionCard({ spec }: { spec: Projection }) {
