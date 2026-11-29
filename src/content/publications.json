@@ -206,28 +206,28 @@
         "id": "results",
         "title": "Real-data training and benchmark results",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Research release 0.3. Separate SBA charge-off and FinQA evidence-retrieval experiments; self-reported reproducible research, not independent product validation."
       },
       {
         "id": "datasets",
         "title": "Dataset inventory and acquisition scope",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/datasets",
+        "url": "https://docs.amlok.io/research-old/datasets",
         "note": "Inventory preserves source-specific units: loan-program rows, disclosures, originations, and financial facts. A row count is not a closed-deal count."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       },
       {
         "id": "graph",
         "title": "Entity and relationship graph",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/entity-graph",
+        "url": "https://docs.amlok.io/research-old/entity-graph",
         "note": "Research design for provenance, entity resolution, relationship types, and uncertainty."
       },
       {
@@ -241,7 +241,7 @@
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
@@ -276,14 +276,14 @@
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
         "id": "reproduce",
         "title": "Reproducibility and saved artifacts",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/reproducibility",
+        "url": "https://docs.amlok.io/research-old/reproducibility",
         "note": "Acquisition, source hashes, cohort construction, predictions, and reproduction instructions."
       }
     ],
@@ -470,21 +470,21 @@
         "id": "mca",
         "title": "Merchant cash advance workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/business/mca",
+        "url": "https://docs.amlok.io/research-old/industries/business/mca",
         "note": "Industry-specific data and assessment scope. Contract terms and institutional policy govern any remittance decision."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "embedded",
         "title": "Embedded finance workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/fintech/embedded-finance",
+        "url": "https://docs.amlok.io/research-old/industries/fintech/embedded-finance",
         "note": "Data coverage, consent, platform context, and economic-event reconciliation."
       },
       {
@@ -498,14 +498,14 @@
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       }
     ],
@@ -664,35 +664,35 @@
         "id": "insurance",
         "title": "Trade credit insurance workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/insurtech/trade-credit",
+        "url": "https://docs.amlok.io/research-old/industries/insurtech/trade-credit",
         "note": "Seller, buyer, invoice, policy, and claims are separate units of analysis."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "graph",
         "title": "Entity and relationship graph",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/entity-graph",
+        "url": "https://docs.amlok.io/research-old/entity-graph",
         "note": "Research design for provenance, entity resolution, relationship types, and uncertainty."
       },
       {
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
@@ -706,7 +706,7 @@
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -884,14 +884,14 @@
         "id": "mortgage",
         "title": "Mortgage lending workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/consumer/mortgage",
+        "url": "https://docs.amlok.io/research-old/industries/consumer/mortgage",
         "note": "Housing affordability, property, collateral, and ongoing monitoring context."
       },
       {
         "id": "consumer",
         "title": "Consumer underwriting research",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/consumer-underwriting",
+        "url": "https://docs.amlok.io/research-old/consumer-underwriting",
         "note": "Affordability, temporal evidence, and consumer-specific evaluation requirements."
       },
       {
@@ -905,21 +905,21 @@
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "datasets",
         "title": "Dataset inventory and acquisition scope",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/datasets",
+        "url": "https://docs.amlok.io/research-old/datasets",
         "note": "Inventory preserves source-specific units: loan-program rows, disclosures, originations, and financial facts. A row count is not a closed-deal count."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       }
     ],
@@ -1095,7 +1095,7 @@
         "id": "auto",
         "title": "Auto finance workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/consumer/auto",
+        "url": "https://docs.amlok.io/research-old/industries/consumer/auto",
         "note": "Separate borrower affordability, vehicle value, finance structure, and realized recoveries."
       },
       {
@@ -1109,28 +1109,28 @@
         "id": "consumer",
         "title": "Consumer underwriting research",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/consumer-underwriting",
+        "url": "https://docs.amlok.io/research-old/consumer-underwriting",
         "note": "Affordability, temporal evidence, and consumer-specific evaluation requirements."
       },
       {
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -1292,28 +1292,28 @@
         "id": "embedded",
         "title": "Embedded finance workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/fintech/embedded-finance",
+        "url": "https://docs.amlok.io/research-old/industries/fintech/embedded-finance",
         "note": "Data coverage, consent, platform context, and economic-event reconciliation."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "financial",
         "title": "Financial analysis and evidence",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/financial-analysis",
+        "url": "https://docs.amlok.io/research-old/financial-analysis",
         "note": "Definitions, reconciliation, and analytical methods; implementation guidance rather than measured portfolio performance."
       },
       {
         "id": "results",
         "title": "Real-data training and benchmark results",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Research release 0.3. Separate SBA charge-off and FinQA evidence-retrieval experiments; self-reported reproducible research, not independent product validation."
       },
       {
@@ -1327,14 +1327,14 @@
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
@@ -1509,28 +1509,28 @@
         "id": "business",
         "title": "Business underwriting research",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/business-underwriting",
+        "url": "https://docs.amlok.io/research-old/business-underwriting",
         "note": "Financial relationships, debt obligations, cash conversion, and research boundaries."
       },
       {
         "id": "financial",
         "title": "Financial analysis and evidence",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/financial-analysis",
+        "url": "https://docs.amlok.io/research-old/financial-analysis",
         "note": "Definitions, reconciliation, and analytical methods; implementation guidance rather than measured portfolio performance."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "findings",
         "title": "Findings from public financial records",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/public-record-findings",
+        "url": "https://docs.amlok.io/research-old/public-record-findings",
         "note": "Source-level cases and extraction checks. Public disclosures are not private borrower histories."
       },
       {
@@ -1551,21 +1551,21 @@
         "id": "graph",
         "title": "Entity and relationship graph",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/entity-graph",
+        "url": "https://docs.amlok.io/research-old/entity-graph",
         "note": "Research design for provenance, entity resolution, relationship types, and uncertainty."
       },
       {
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "results",
         "title": "Real-data training and benchmark results",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Research release 0.3. Separate SBA charge-off and FinQA evidence-retrieval experiments; self-reported reproducible research, not independent product validation."
       }
     ],
@@ -1722,14 +1722,14 @@
         "id": "consumer",
         "title": "Consumer underwriting research",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/consumer-underwriting",
+        "url": "https://docs.amlok.io/research-old/consumer-underwriting",
         "note": "Affordability, temporal evidence, and consumer-specific evaluation requirements."
       },
       {
         "id": "financial",
         "title": "Financial analysis and evidence",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/financial-analysis",
+        "url": "https://docs.amlok.io/research-old/financial-analysis",
         "note": "Definitions, reconciliation, and analytical methods; implementation guidance rather than measured portfolio performance."
       },
       {
@@ -1743,21 +1743,21 @@
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       }
     ],
@@ -1851,14 +1851,14 @@
         "id": "graph",
         "title": "Entity and relationship graph",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/entity-graph",
+        "url": "https://docs.amlok.io/research-old/entity-graph",
         "note": "Research design for provenance, entity resolution, relationship types, and uncertainty."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
@@ -1872,14 +1872,14 @@
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -1974,28 +1974,28 @@
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -2085,7 +2085,7 @@
         "id": "results",
         "title": "Real-data training and benchmark results",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Research release 0.3. Separate SBA charge-off and FinQA evidence-retrieval experiments; self-reported reproducible research, not independent product validation."
       },
       {
@@ -2106,14 +2106,14 @@
         "id": "financial",
         "title": "Financial analysis and evidence",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/financial-analysis",
+        "url": "https://docs.amlok.io/research-old/financial-analysis",
         "note": "Definitions, reconciliation, and analytical methods; implementation guidance rather than measured portfolio performance."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -2201,14 +2201,14 @@
         "id": "financial",
         "title": "Financial analysis and evidence",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/financial-analysis",
+        "url": "https://docs.amlok.io/research-old/financial-analysis",
         "note": "Definitions, reconciliation, and analytical methods; implementation guidance rather than measured portfolio performance."
       },
       {
         "id": "findings",
         "title": "Findings from public financial records",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/public-record-findings",
+        "url": "https://docs.amlok.io/research-old/public-record-findings",
         "note": "Source-level cases and extraction checks. Public disclosures are not private borrower histories."
       },
       {
@@ -2222,14 +2222,14 @@
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       }
     ],
@@ -2323,35 +2323,35 @@
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "business",
         "title": "Business underwriting research",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/business-underwriting",
+        "url": "https://docs.amlok.io/research-old/business-underwriting",
         "note": "Financial relationships, debt obligations, cash conversion, and research boundaries."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -2449,28 +2449,28 @@
         "id": "mca",
         "title": "Merchant cash advance workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/business/mca",
+        "url": "https://docs.amlok.io/research-old/industries/business/mca",
         "note": "Industry-specific data and assessment scope. Contract terms and institutional policy govern any remittance decision."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "financial",
         "title": "Financial analysis and evidence",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/financial-analysis",
+        "url": "https://docs.amlok.io/research-old/financial-analysis",
         "note": "Definitions, reconciliation, and analytical methods; implementation guidance rather than measured portfolio performance."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       }
     ],
@@ -2563,28 +2563,28 @@
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -2679,14 +2679,14 @@
         "id": "monitor",
         "title": "Monitoring and change detection",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/monitoring",
+        "url": "https://docs.amlok.io/research-old/monitoring",
         "note": "Proposed monitoring design, observation windows, baselines, and evaluation requirements."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
@@ -2700,7 +2700,7 @@
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       }
     ],
@@ -2794,28 +2794,28 @@
         "id": "embedded",
         "title": "Embedded finance workflows",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/industries/fintech/embedded-finance",
+        "url": "https://docs.amlok.io/research-old/industries/fintech/embedded-finance",
         "note": "Data coverage, consent, platform context, and economic-event reconciliation."
       },
       {
         "id": "record",
         "title": "Financial record model",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/record-model",
+        "url": "https://docs.amlok.io/research-old/record-model",
         "note": "Proposed representation of source, entity, amount, period, event time, and knowledge time."
       },
       {
         "id": "evaluation",
         "title": "Evaluation design",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/evaluation",
+        "url": "https://docs.amlok.io/research-old/evaluation",
         "note": "Evaluation protocols and research objectives. A specified protocol is not evidence that an experiment has been completed."
       },
       {
         "id": "card",
         "title": "Research model card",
         "publisher": "Amlok research and product documentation",
-        "url": "https://docs.amlok.io/research/model-card",
+        "url": "https://docs.amlok.io/research-old/model-card",
         "note": "Intended uses, exclusions, status of model development, and limits to generalization."
       }
     ],
@@ -3075,14 +3075,14 @@
         "id": "segment",
         "title": "Consumer Personal benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/consumer/personal",
+        "url": "https://docs.amlok.io/research-old/industries/consumer/personal",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -3351,14 +3351,14 @@
         "id": "segment",
         "title": "Consumer Auto benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/consumer/auto",
+        "url": "https://docs.amlok.io/research-old/industries/consumer/auto",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -3622,14 +3622,14 @@
         "id": "segment",
         "title": "Consumer Mortgage benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/consumer/mortgage",
+        "url": "https://docs.amlok.io/research-old/industries/consumer/mortgage",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -3899,14 +3899,14 @@
         "id": "segment",
         "title": "Consumer Student benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/consumer/student",
+        "url": "https://docs.amlok.io/research-old/industries/consumer/student",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -4170,14 +4170,14 @@
         "id": "segment",
         "title": "Consumer Rent benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/consumer/rent",
+        "url": "https://docs.amlok.io/research-old/industries/consumer/rent",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -4446,14 +4446,14 @@
         "id": "segment",
         "title": "Business SMB benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/business/smb",
+        "url": "https://docs.amlok.io/research-old/industries/business/smb",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -4717,14 +4717,14 @@
         "id": "segment",
         "title": "Business Commercial benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/business/commercial",
+        "url": "https://docs.amlok.io/research-old/industries/business/commercial",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -4998,14 +4998,14 @@
         "id": "segment",
         "title": "Business Financing benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/business/business-financing",
+        "url": "https://docs.amlok.io/research-old/industries/business/business-financing",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -5264,14 +5264,14 @@
         "id": "segment",
         "title": "Banks benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/institutions/banks",
+        "url": "https://docs.amlok.io/research-old/industries/institutions/banks",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -5525,14 +5525,14 @@
         "id": "segment",
         "title": "Credit Unions benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/institutions/credit-unions",
+        "url": "https://docs.amlok.io/research-old/industries/institutions/credit-unions",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -5801,14 +5801,14 @@
         "id": "segment",
         "title": "Alternative Lenders benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/institutions/alternative-lenders",
+        "url": "https://docs.amlok.io/research-old/industries/institutions/alternative-lenders",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -6072,14 +6072,14 @@
         "id": "segment",
         "title": "Digital Lenders benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/fintech/digital-lenders",
+        "url": "https://docs.amlok.io/research-old/industries/fintech/digital-lenders",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -6353,14 +6353,14 @@
         "id": "segment",
         "title": "Embedded Finance benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/fintech/embedded-finance",
+        "url": "https://docs.amlok.io/research-old/industries/fintech/embedded-finance",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -6614,14 +6614,14 @@
         "id": "segment",
         "title": "Platforms benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/fintech/platforms",
+        "url": "https://docs.amlok.io/research-old/industries/fintech/platforms",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -6877,14 +6877,14 @@
         "id": "segment",
         "title": "Trade Credit benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/insurtech/trade-credit",
+        "url": "https://docs.amlok.io/research-old/industries/insurtech/trade-credit",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -7143,14 +7143,14 @@
         "id": "segment",
         "title": "Surety benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/insurtech/surety",
+        "url": "https://docs.amlok.io/research-old/industries/insurtech/surety",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -7424,14 +7424,14 @@
         "id": "segment",
         "title": "Premium Finance benchmark and evaluation definitions",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/industries/insurtech/premium-finance",
+        "url": "https://docs.amlok.io/research-old/industries/insurtech/premium-finance",
         "note": "Segment-specific research definitions and proposed evaluation tasks. This is a research framework, not a claim of completed segment validation."
       },
       {
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have limited populations and tasks. They do not establish performance for this segment."
       }
     ],
@@ -7995,7 +7995,7 @@
         "id": "segment",
         "title": "MCA benchmarks",
         "publisher": "Amlok research",
-        "url": "https://docs.amlok.io/research/industries/business/mca",
+        "url": "https://docs.amlok.io/research-old/industries/business/mca",
         "note": "Receipt definitions, contractual remittances, reconciliation and merchant-level evaluation design. A research specification is not a completed performance validation."
       },
       {
@@ -8023,7 +8023,7 @@
         "id": "results",
         "title": "Measured research results",
         "publisher": "Amlok research",
-        "url": "https://docs.amlok.io/research/public-results",
+        "url": "https://docs.amlok.io/research-old/public-results",
         "note": "Published SBA structured-loan and FinQA retrieval experiments have defined task and population limits; they do not validate MCA performance."
       }
     ],
