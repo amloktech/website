@@ -33,7 +33,14 @@ for p in PUBLICATIONS:
             t = s['table']
             assert all(len(row) == len(t['headings']) for row in t['rows'])
     assert citations == ids, (p['slug'], 'missing or unused sources', citations ^ ids)
-    assert all(s['url'].startswith('https://') for s in p['sources'])
+    for source in p['sources']:
+        assert source.get('url') or source.get('relatedResearch'), (p['slug'], source['id'], 'missing reference')
+        if source.get('url'):
+            assert source['url'].startswith('https://')
+        if source.get('relatedResearch'):
+            related = source['relatedResearch']
+            assert related['title'] and related['url'].startswith('https://docs.amlok.io/research/')
+        assert '/research-old' not in json.dumps(source), (p['slug'], source['id'], 'archive navigation')
     assert all(slug in by_slug for slug in p['related'])
     assert any(page['slug'] == p['slug'] for page in PAGES)
     assert any(page['path'] == '/' + p['slug'] for page in INDEX)

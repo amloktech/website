@@ -1,6 +1,6 @@
 import data from '@/content/publications.json';
 
-export type PublicationSource = { id: string; title: string; publisher: string; url: string; note: string };
+export type PublicationSource = { id: string; title: string; publisher: string; url?: string; note: string; relatedResearch?: { title: string; url: string } };
 export type PublicationFigure = {
   title: string; kind: 'bars' | 'flow'; label: string; caption: string; sources: string[];
   unit?: string; max?: number;
