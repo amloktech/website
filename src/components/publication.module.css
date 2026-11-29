@@ -12,3 +12,5 @@
   .tableWrap { max-width:100%; overscroll-behavior-x:contain; }
   .tableWrap:focus-visible { outline:3px solid #3478ff; outline-offset:3px; }
 }
+
+.sourceTitle{font-size:14px;line-height:1.4;font-weight:600;color:#14234c}
