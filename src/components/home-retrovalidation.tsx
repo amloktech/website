@@ -88,7 +88,9 @@ export function HomeRetrovalidation() {
         <dl className={styles.datasetStats}>
           <div><dt>Closed deals studied</dt><dd>275,019</dd></div>
           <div><dt>Metadata records</dt><dd>6,322,690</dd></div>
-          <div><dt>Avg. data points per business</dt><dd>1,300</dd></div>
+          <div><dt>Average data points per business</dt><dd>1,300</dd></div>
+          <div><dt>Financial attributes</dt><dd>13,000+</dd></div>
+          <div><dt>Transaction categories</dt><dd>320+</dd></div>
         </dl>
         <div className={styles.institutions}>
           <ResearchInstitutionLogos className={styles.logos} />
