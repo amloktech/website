@@ -1,15 +1,15 @@
 'use client';
 
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
-import { Bell, Building2, Check, ChevronDown, ChevronRight, Copy, ExternalLink, FileText, Info, LockKeyhole, Mail, MapPin, Search, Shield, SlidersHorizontal, Sparkles, X } from 'lucide-react';
+import { Bell, Building2, Check, ChevronDown, ChevronRight, Copy, ExternalLink, FileText, Info, LockKeyhole, Mail, MapPin, Search, Shield, SlidersHorizontal, X } from 'lucide-react';
 import { Wordmark } from './ui';
-import { ControlCategoryTable, FrameworkBadge, TrustMediaOverview } from './trust-center-elements';
+import { ControlCategoryTable, FrameworkBadge } from './trust-center-elements';
 import { trustCategories, trustContact, trustControls, trustFaqs, trustFrameworkGroups, trustFrameworks, trustResources, trustSubprocessors, type TrustResource } from '@/content/trust-center';
 import { trustTopics } from '@/content/trust-center-topics';
 import { TrustDocuments, TrustTopicDetail, TrustTopicGrid } from './trust-center-sections';
 import s from './trust-center.module.css';
 
-const tabs = ['Overview', 'Resources', 'Controls', 'Subprocessors', 'FAQ', 'Updates', 'Media'] as const;
+const tabs = ['Overview', 'Resources', 'Controls', 'Subprocessors', 'FAQ', 'Updates'] as const;
 type Tab = typeof tabs[number];
 type RequestKind = 'access' | 'updates' | 'question' | 'issue' | 'reclaim';
 type Modal = { kind: RequestKind; resource?: string } | { kind: 'framework'; id: string };
@@ -221,7 +221,6 @@ export function TrustCenter() {
               <section><SectionTitle title="Subprocessors" count={trustSubprocessors.length} action="View all" onClick={() => navigate('Subprocessors', true)}/><div className={`${s.card} ${s.vendorPreview}`}>{trustSubprocessors.map(vendor => <button className={s.vendorCompact} key={vendor.id} onClick={() => { setVendorQuery(vendor.name); navigate('Subprocessors', true); }}><ProviderLogo id={vendor.id}/><span><strong>{vendor.name}</strong><small>{vendor.category}</small><small className={s.vendorRegion}><MapPin size={11}/>{vendor.location}</small></span><ChevronRight size={16}/></button>)}</div></section>
               <section><SectionTitle title="Frequently asked questions" action="View all" onClick={() => navigate('FAQ', true)}/>{faqList(trustFaqs.slice(0, 4))}</section>
               <section><SectionTitle title="Trust center updates" action="View all" onClick={() => navigate('Updates', true)}/><div className={s.overviewUpdates}>{updates.slice(0,2).map(update => <article key={update.name} className={`${s.card} ${s.updatePreview}`}><span className={s.eyebrow}>{update.category}</span><h3>{update.name}</h3><details className={s.updateReadMore}><summary>Read more<ChevronDown size={15}/></summary><p>{update.description}</p><External className={s.inlineLink} href={update.href}>{update.label}</External></details></article>)}</div></section>
-              <section><SectionTitle title="Media" action="View all" onClick={() => navigate('Media', true)}/><TrustMediaOverview compact/></section>
               <section className={s.reviewBanner}><span><LockKeyhole size={23}/></span><div><h3>Start your security review</h3><p>Tell us which materials your team needs.</p></div><button className={s.primaryButton} onClick={() => request()}>Request access</button></section>
             </div>
           </div>}
@@ -242,7 +241,6 @@ export function TrustCenter() {
 
           {tab === 'Updates' && <section><SectionTitle title="Trust center updates"/><div className={s.bottomCallout}><div><h3>Stay informed</h3><p>Ask to receive security, privacy, and provider updates.</p></div><button className={s.primaryButton} onClick={() => openModal({kind:'updates'})}><Bell size={16}/>Subscribe</button></div><div className={s.updatesGrid}>{updates.map(update => <article key={update.name} className={s.documentCard}><span className={s.eyebrow}>{update.category}</span><h3>{update.name}</h3><p>{update.description}</p><External className={s.inlineLink} href={update.href}>{update.label}</External></article>)}</div></section>}
 
-          {tab === 'Media' && <section><SectionTitle title="Media & platform overview"/><p className={s.sectionDescription}>A closer look at the platform, its governance, and the boundaries of your deployment.</p><div className={s.mediaGrid}><TrustMediaOverview/><article className={s.mediaFeature}><div className={s.aiVisual}><span><Sparkles size={36}/></span><div><span>Governance</span><span>Evidence</span><span>Human oversight</span></div></div><div className={s.mediaCopy}><span className={s.eyebrow}>Responsible AI</span><h3>Review the model behind the insight.</h3><p>Understand the AI governance questions, model validation, and institution-specific controls that belong in a deployment review.</p><External className={s.inlineLink} href="https://docs.amlok.io/security/ai-governance">Read AI governance</External></div></article></div></section>}
         </>}
       </div></main>
       <footer className={s.footer}><a href="/" aria-label="Amlok home"><Wordmark/></a><span>© {new Date().getFullYear()} Amlok Tech Inc.</span><nav aria-label="Trust center footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/status">Service status</a><button onClick={() => openModal({kind:'issue'})}>Report an issue</button></nav></footer>
