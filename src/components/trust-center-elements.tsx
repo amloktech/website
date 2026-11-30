@@ -1,8 +1,7 @@
 'use client';
 
-import { useEffect, useId, useState } from 'react';
-import { BookOpen, Building2, ChevronLeft, ChevronRight, ExternalLink, Layers, Pause, Play, RotateCcw } from 'lucide-react';
-import { Wordmark } from './ui';
+import { useId, useState } from 'react';
+import { ChevronLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import type { TrustCategory, TrustControl, TrustFramework } from '@/content/trust-center';
 import s from './trust-center.module.css';
 
@@ -62,33 +61,4 @@ export function ControlCategoryTable({ category, controls }: { category: TrustCa
     <div className={s.controlTableWrap}><table className={s.controlTable}><thead><tr><th scope="col">Control</th><th scope="col">Status</th></tr></thead><tbody>{controls.slice(start, start + pageSize).map(control => <tr key={control.id}><td><strong>{control.name}</strong><p>{control.description}</p><a href={control.href} {...(control.href.startsWith('https://') ? {target:'_blank',rel:'noopener noreferrer'} : {})}>Documentation<ExternalLink size={12}/></a></td><td><span className={control.status === 'Documented' ? s.publicTag : s.neutralTag}>{control.status}</span></td></tr>)}</tbody></table></div>
     <nav className={s.pagination} aria-label={`${category.name} pagination`}><span>{start + 1}–{Math.min(start + pageSize, controls.length)} of {controls.length}</span><button aria-label={`Previous ${category.name} page`} disabled={currentPage === 1} onClick={() => setPage(currentPage - 1)}><ChevronLeft size={17}/></button><span>Page {currentPage} of {pageCount}</span><button aria-label={`Next ${category.name} page`} disabled={currentPage === pageCount} onClick={() => setPage(currentPage + 1)}><ChevronRight size={17}/></button></nav>
   </section>;
-}
-
-const overviewSteps = [
-  { label: 'Connect', title: 'Start with permitted data.', description: 'Connect authorized sources to build a clearer picture of the applicant and their business.' },
-  { label: 'Understand', title: 'Bring the evidence together.', description: 'Connect entities, transactions, and relationships to support a risk assessment.' },
-  { label: 'Monitor', title: 'Follow a changing risk picture.', description: 'Monitor changing borrower conditions throughout the life of a portfolio.' },
-  { label: 'Decide', title: 'Keep decisions with your team.', description: 'Your institution owns its credit policies, review process, and lending decisions.' },
-];
-
-export function TrustMediaOverview({ compact = false }: { compact?: boolean }) {
-  const [step, setStep] = useState(0);
-  const [playing, setPlaying] = useState(false);
-  useEffect(() => {
-    if (!playing) return;
-    const timer = window.setTimeout(() => {
-      if (step === overviewSteps.length - 1) setPlaying(false);
-      else setStep(step + 1);
-    }, 3600);
-    return () => window.clearTimeout(timer);
-  }, [playing, step]);
-  return <article className={`${s.mediaFeature} ${compact ? s.compactMedia : ''}`}>
-    <div className={s.mediaPlayer}>
-      <div className={s.mediaPlayerTop}><Wordmark/><span>Platform overview</span></div>
-      <div className={s.playerDiagram} data-step={step} data-playing={playing}><span className={s.diagramNode}><Layers size={22}/></span><span className={s.flowLine}/><span className={s.diagramNode}><BookOpen size={22}/></span><span className={s.flowLine}/><span className={s.diagramNode}><Building2 size={22}/></span></div>
-      <div className={s.playerCaption} aria-live={playing ? 'off' : 'polite'}><strong>{overviewSteps[step].title}</strong><p>{overviewSteps[step].description}</p></div>
-      <div className={s.playerControls}><button aria-label={playing ? 'Pause platform overview' : 'Play platform overview'} onClick={() => { if (step === overviewSteps.length - 1 && !playing) setStep(0); setPlaying(!playing); }}>{playing ? <Pause size={17}/> : <Play size={17}/>}</button><div className={s.playerSteps}>{overviewSteps.map((item, index) => <button key={item.label} aria-label={`Overview step ${index + 1}: ${item.label}`} aria-current={step === index ? 'step' : undefined} onClick={() => {setStep(index);setPlaying(false);}}><span/><small>{item.label}</small></button>)}</div><button aria-label="Restart platform overview" onClick={() => {setStep(0);setPlaying(false);}}><RotateCcw size={16}/></button></div>
-    </div>
-    <div className={s.mediaCopy}><h3>Introducing Amlok</h3><p>Infrastructure for risk intelligence, built around the credit lifecycle.</p><a className={s.inlineLink} href="https://docs.amlok.io/security/overview" target="_blank" rel="noopener noreferrer">Explore the platform<ExternalLink size={14}/></a></div>
-  </article>;
 }
