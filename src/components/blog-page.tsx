@@ -39,7 +39,7 @@ function BlogFeatured() {
 }
 
 function MoreResources() {
-  return <section className={styles.more}><div className="cp-inner"><div><span className="cp-eyebrow"><i/>KEEP EXPLORING</span><h2>A little more <span className="home-heading-gradient">perspective.</span></h2></div><div className={styles.moreLinks}><a href="/research">Research library <ArrowUpRight size={20}/></a><a href="/platform">The Amlok platform <ArrowUpRight size={20}/></a><a href="/developers">Developer resources <ArrowUpRight size={20}/></a></div></div></section>;
+  return <section className={styles.more}><div className="cp-inner"><div><span className="cp-eyebrow"><i/>KEEP EXPLORING</span><h2>A little more <span className="home-heading-gradient">perspective.</span></h2></div><div className={styles.moreLinks}><a href="https://docs.amlok.io/research/">Research library <ArrowUpRight size={20}/></a><a href="/platform">The Amlok platform <ArrowUpRight size={20}/></a><a href="/developers">Developer resources <ArrowUpRight size={20}/></a></div></div></section>;
 }
 
 export function BlogPage() {

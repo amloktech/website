@@ -881,24 +881,6 @@
     "sources": []
   },
   {
-    "slug": "research",
-    "label": "Research",
-    "title": "Deep dives on",
-    "accent": "risk intelligence.",
-    "description": "Research, reports, and practical perspectives on the financial relationships, borrower behaviour, and emerging signals shaping modern credit decisions.",
-    "visual": "graph",
-    "kind": "research",
-    "sections": [],
-    "steps": [],
-    "faq": [],
-    "related": [
-      "blog",
-      "platform/risk-graph",
-      "contact"
-    ],
-    "sources": []
-  },
-  {
     "kind": "research",
     "sections": [
       {

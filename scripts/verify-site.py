@@ -123,11 +123,19 @@ else:
             continue
         source, target, code = line.split()
         redirects[source] = (target, code)
-        if source in paths or not exported(target) or code != '301':
+        is_research_redirect = source in ('/research', '/research/') and target == 'https://docs.amlok.io/research/'
+        if source in paths or (not is_research_redirect and not exported(target)) or code != '301':
             errors.append(f'Invalid legacy redirect: {line}')
     for legacy in ('/modules/white-label', '/modules/white-label/'):
         if redirects.get(legacy) != ('/modules/white-label-experiences', '301'):
             errors.append(f'Missing white-label redirect: {legacy}')
+
+# The retired overview must not shadow the documentation redirects.
+for research_path in ('/research', '/research/'):
+    if redirects.get(research_path) != ('https://docs.amlok.io/research/', '301'):
+        errors.append(f'Missing research redirect: {research_path}')
+    if exported(research_path):
+        errors.append(f'Retired research overview still exported: {research_path}')
 
 if errors:
     print('\n'.join(sorted(set(errors))))

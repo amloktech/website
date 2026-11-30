@@ -410,7 +410,7 @@ export function HomeHero() {
               <span className="home-risk-operations-type"><i aria-hidden="true"/>RESEARCH</span>
               <h3>Building a foundational risk graph</h3>
               <p>We’re building a risk intelligence AI model to remove intelligence as a bottleneck to deploying capital. By connecting borrowers, transactions, and related entities, it will help institutions see how risk moves across a portfolio over time.</p>
-              <a href="/research">Explore research <ArrowUpRight size={18} aria-hidden="true"/></a>
+              <a href="https://docs.amlok.io/research/">Explore research <ArrowUpRight size={18} aria-hidden="true"/></a>
             </div>
             <div className="home-risk-operations-visual whitepaper-image-area">
               <div className="home-risk-operations-graphic"><ProductIllustration kind="graph" brandFill="hero"/></div>

@@ -79,7 +79,7 @@ export function HomeRetrovalidation() {
         </div>
         <div className={styles.intro}>
           <p>Our retrovalidation work looks back at historical deals to examine what connected data makes visible: more assessable information, clearer financial relationships, and earlier signals of distress.</p>
-          <a href="/research" className={styles.researchLink}>Explore the research <ArrowUpRight size={18} aria-hidden="true" /></a>
+          <a href="https://docs.amlok.io/research/" className={styles.researchLink}>Explore the research <ArrowUpRight size={18} aria-hidden="true" /></a>
         </div>
       </header>
 

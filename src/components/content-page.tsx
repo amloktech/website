@@ -15,7 +15,6 @@ import { PageActions } from './page-actions';
 import { SiteHeader } from './site-header';
 import { ProductIllustration } from './product-illustration';
 import { HomePricing } from './home-pricing';
-import { ResearchLibrary } from './research-library';
 import { ResearchListing } from './research-listing';
 import { BlogArticle, BlogPage } from './blog-page';
 import { blogPosts } from '@/content/blog-posts';
@@ -35,7 +34,7 @@ const groupPaths: Record<string,string> = {products:'/products',platform:'/platf
 const directoryGroups: Record<string,string> = {Platform:'Platform & products',platform:'Platform & products',products:'Platform & products',integrations:'Platform & products',pricing:'Platform & products',solutions:'Solutions & modules',modules:'Solutions & modules',industries:'Industries',developers:'Developers',changelog:'Developers',status:'Developers',research:'Resources','case-studies':'Resources',whitepapers:'Resources','industry-guides':'Resources',blog:'Resources',Company:'Company',manifesto:'Company',careers:'Company',trust:'Company',contact:'Company','get-started':'Company',compare:'Comparisons',privacy:'Policies',cookies:'Policies',terms:'Policies','site-map':'Resources'};
 
 function PageCards({slugs,compact=false}:{slugs:string[];compact?:boolean}) {
-  return <div className={`cp-link-grid${compact?' is-compact':''}`}>{slugs.map(slug=>{const page=findSitePage(slug);return page?<a className="cp-link-card" href={'/'+page.slug} key={slug}>{!compact&&<div className="cp-card-art"><ProductIllustration kind={page.visual}/></div>}<span className="cp-eyebrow"><BrandText>{groupNames[slug.split('/')[0]]||'Explore Amlok'}</BrandText></span><h3>{page.label}</h3><p>{page.description}</p><span className="cp-text-link">Explore <ArrowUpRight size={17} aria-hidden="true"/></span></a>:null;})}</div>;
+  return <div className={`cp-link-grid${compact?' is-compact':''}`}>{slugs.map(slug=>{const page=slug==='research'?{slug,label:'Research',description:'Explore financial evidence, model architecture, benchmarks, and the methods behind Amlok’s research.',visual:'graph' as const}:findSitePage(slug);return page?<a className="cp-link-card" href={slug==='research'?'https://docs.amlok.io/research/':'/'+page.slug} key={slug}>{!compact&&<div className="cp-card-art"><ProductIllustration kind={page.visual}/></div>}<span className="cp-eyebrow"><BrandText>{groupNames[slug.split('/')[0]]||'Explore Amlok'}</BrandText></span><h3>{page.label}</h3><p>{page.description}</p><span className="cp-text-link">Explore <ArrowUpRight size={17} aria-hidden="true"/></span></a>:null;})}</div>;
 }
 
 function Comparison({page}:{page:SitePageContent}) {
@@ -68,7 +67,7 @@ export function ContentPage({page}:{page:SitePageContent}) {
   if (blogPost) return <BlogArticle page={page} post={blogPost}/>;
   const group=page.slug.split('/')[0];
   const legal=page.kind==='legal';
-  const researchCollection = ['research','whitepapers','industry-guides'].includes(page.slug);
+  const researchCollection = ['whitepapers','industry-guides'].includes(page.slug);
   const collectionLabel = page.slug==='whitepapers'?'whitepapers':page.slug==='industry-guides'?'industry guides':'research';
   const editorial=['article','manifesto','legal'].includes(page.kind);
   const breadcrumb=[{name:'Home',item:siteOrigin},...(page.slug.includes('/')?[{name:groupNames[group]||group,item:siteOrigin+(groupPaths[group]||'/')}]:[]),{name:page.label,item:siteOrigin+'/'+page.slug}];
@@ -86,7 +85,6 @@ export function ContentPage({page}:{page:SitePageContent}) {
     {page.kind==='integrations'&&<IntegrationDirectory/>}
     {page.kind==='contact'&&<ContactComposer/>}
     {page.kind==='pricing'&&<><HomePricing/><PricingEstimator/></>}
-    {page.slug==='research'&&<ResearchLibrary/>}
     {(page.slug==='whitepapers'||page.slug==='industry-guides')&&<ResearchListing collection={page.slug}/>}
     {page.kind==='sitemap'&&<section className="cp-section"><div className="cp-inner cp-site-map">{Object.entries(Object.groupBy(pageIndex,page=>directoryGroups[page.category]||'Explore Amlok')).map(([group,entries])=><nav key={group} aria-label={group}><h2>{group}</h2><ul>{entries?.map(entry=><li key={entry.path}><a href={entry.path}>{entry.title}<ArrowUpRight size={14}/></a></li>)}</ul></nav>)}</div></section>}
     {page.kind==='comparison'&&<Comparison page={page}/>}
