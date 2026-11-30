@@ -1,0 +1,92 @@
+[
+  {
+    "category": "Financial evidence",
+    "gradientTitle": "",
+    "title": "Transaction classification and reconciliation",
+    "description": "Bilingual transaction meaning, the 327-category taxonomy, payment-event linking, and financial reconciliation. Includes the 79-metric evidence specification.",
+    "image": "whitepaper-01-transaction-reconciliation",
+    "href": "https://docs.amlok.io/whitepapers/01-transaction-reconciliation",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Credit risk",
+    "gradientTitle": "",
+    "title": "Financial events and interpretable credit risk",
+    "description": "Business and guarantor event representations, the 24-dimension risk model, credit benchmarks, calibration, and 19 risk metrics.",
+    "image": "whitepaper-02-financial-event-credit",
+    "href": "https://docs.amlok.io/whitepapers/02-financial-event-credit",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Network risk",
+    "gradientTitle": "",
+    "title": "Entity relationships and network risk",
+    "description": "Identity resolution, ownership, circular flows, payment intermediaries, and supplier vulnerability. Incorporates the 03B companion study and its six metrics alongside eight relationship metrics.",
+    "image": "whitepaper-03-entity-network-risk",
+    "href": "https://docs.amlok.io/whitepapers/03-entity-network-risk",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Lending capacity",
+    "gradientTitle": "",
+    "title": "Cash-flow forecasting and lending capacity",
+    "description": "History-aware forecasts, customer retention, supported collateral, and lending constraints. Includes the complete 58-metric capacity specification.",
+    "image": "whitepaper-04-lending-capacity",
+    "href": "https://docs.amlok.io/whitepapers/04-lending-capacity",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Monitoring",
+    "gradientTitle": "",
+    "title": "Comparable-scope monitoring and investigation",
+    "description": "Like-for-like financial changes, evidence-grounded investigation, and 14 monitoring and evidence-quality metrics.",
+    "image": "whitepaper-05-monitoring-investigation",
+    "href": "https://docs.amlok.io/whitepapers/05-monitoring-investigation",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Evidence taxonomy",
+    "gradientTitle": "",
+    "title": "Financial evidence taxonomy and metric catalog",
+    "description": "The relationship between 24 dimensions, 184 metrics, 327 transaction categories, and the wider evidence catalog.",
+    "image": "whitepaper-06-financial-evidence-catalog",
+    "href": "https://docs.amlok.io/whitepapers/06-financial-evidence-catalog",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Loss estimation",
+    "gradientTitle": "",
+    "title": "Document integrity and loss estimation",
+    "description": "Document evidence, applicant selection, disbursement analysis, loss-given-default estimation, and risk-adjusted scenarios.",
+    "image": "whitepaper-07-document-loss-models",
+    "href": "https://docs.amlok.io/whitepapers/07-document-loss-models",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Agent evaluation",
+    "gradientTitle": "",
+    "title": "Borrower state and agent evaluation",
+    "description": "Continuous borrower-state estimation, intervention-effect analysis, feedback, and the responsibilities of 16 research agents.",
+    "image": "whitepaper-08-borrower-state-agents",
+    "href": "https://docs.amlok.io/whitepapers/08-borrower-state-agents",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Private collaboration",
+    "gradientTitle": "",
+    "title": "Private collaboration and geographic adaptation",
+    "description": "Institution-level collaboration, privacy mechanisms, and transfer of financial representations across jurisdictions.",
+    "image": "whitepaper-09-private-collaboration-transfer",
+    "href": "https://docs.amlok.io/whitepapers/09-private-collaboration-transfer",
+    "researchPeriod": "August 2025 - November 2026"
+  },
+  {
+    "category": "Adaptive defense",
+    "gradientTitle": "",
+    "title": "Adaptive defense and counterfactual analysis",
+    "description": "Adaptive fraud strategies, constrained borrower scenarios, embedded-finance assessment, and portfolio economics.",
+    "image": "whitepaper-10-adaptive-defense-recourse",
+    "href": "https://docs.amlok.io/whitepapers/10-adaptive-defense-recourse",
+    "researchPeriod": "August 2025 - November 2026"
+  }
+]
