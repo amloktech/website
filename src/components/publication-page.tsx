@@ -37,7 +37,7 @@ export function PublicationPage({ publication: p }: { publication: Publication }
   const blog = p.format === 'Article';
   const industryGuide = p.slug.startsWith('industry-guides/');
   const collection = blog ? 'Blog' : industryGuide ? 'Industry Guides' : 'Research';
-  const collectionHref = blog ? '/blog' : industryGuide ? '/industry-guides' : '/research';
+  const collectionHref = blog ? '/blog' : industryGuide ? '/industry-guides' : 'https://docs.amlok.io/research/';
   const schema = { '@context': 'https://schema.org', '@type': blog ? 'BlogPosting' : 'Article', headline: `${p.title} ${p.accent}`, description: p.description, author: { '@type': 'Organization', name: 'Amlok', url: siteOrigin }, publisher: { '@type': 'Organization', name: 'Amlok', url: siteOrigin }, image: new URL(`/images/publications/${p.slug.split('/').pop()}.png`, siteOrigin).href, mainEntityOfPage: new URL(`/${p.slug}`, siteOrigin).href, citation: p.sources.map(source => source.url ?? { '@type': 'CreativeWork', name: source.title, publisher: { '@type': 'Organization', name: source.publisher } }) };
   let figureNumber = 0;
   return <main className={`home-page cp-page ${styles.page}`} id="top">

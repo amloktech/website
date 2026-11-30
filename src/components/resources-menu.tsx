@@ -9,7 +9,7 @@ import { ArrowUpRight, ChevronDown } from 'lucide-react';
 // Shared by desktop navigation, mobile navigation, and the footer.
 export const resourceGroups = [
   {title:'Read & Explore',links:[
-    {label:'Research',href:'/research'},
+    {label:'Research',href:'https://docs.amlok.io/research/'},
     {label:'Case Studies',href:'/case-studies'},
     {label:'Whitepapers',href:'/whitepapers'},
     {label:'Industry Guides',href:'/industry-guides'},

@@ -1,4 +1,5 @@
 import guideIndex from './industry-guide-index.json';
+import whitepaperIndex from './whitepaper-index.json';
 
 // Keep the homepage curated while the searchable library includes every guide.
 export const resources = [
@@ -101,10 +102,16 @@ export type ResearchResource = {
   description: string;
   image: string;
   href: string;
-  readMinutes: number;
-  date: string;
+  readMinutes?: number;
+  date?: string;
+  researchPeriod?: string;
 };
 
 export const industryGuides: ResearchResource[] = guideIndex.map(guide => ({ ...guide, format: 'Guide' }));
-export const researchLibrary: ResearchResource[] = [...resources, ...industryGuides];
+export const researchWhitepapers: ResearchResource[] = whitepaperIndex.map(paper => ({ ...paper, format: 'Whitepaper' }));
+export const researchLibrary: ResearchResource[] = [
+  ...resources.filter(resource => resource.format !== 'Whitepaper'),
+  ...researchWhitepapers,
+  ...industryGuides,
+];
 export const industryGroups = ['Consumer Lending', 'Business Lending', 'Financial Institutions', 'Fintech', 'Insurtech'] as const;

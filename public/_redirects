@@ -7,3 +7,7 @@
 /use-cases/ /solutions 301
 /guides /industry-guides 301
 /guides/ /industry-guides 301
+
+# Research lives in the documentation; individual website articles stay available.
+/research https://docs.amlok.io/research/ 301
+/research/ https://docs.amlok.io/research/ 301

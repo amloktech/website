@@ -5,7 +5,7 @@ import { BrandText } from './ui';
 import { ResearchAction } from './research-action';
 import { useEffect, useState } from 'react';
 import { ChevronDown, Search, X } from 'lucide-react';
-import { industryGuides, industryGroups, researchLibrary } from '@/content/research-resources';
+import { industryGuides, industryGroups, researchLibrary, researchWhitepapers } from '@/content/research-resources';
 import styles from './research-library.module.css';
 
 const filters = [
@@ -63,7 +63,7 @@ export function ResearchListing({ collection }: { collection?: 'whitepapers' | '
   }
 
   const terms = searchable(query).trim().split(/\s+/).filter(Boolean);
-  const source = isIndustryLibrary ? industryGuides : researchLibrary;
+  const source = collection === 'whitepapers' ? researchWhitepapers : isIndustryLibrary ? industryGuides : researchLibrary;
   const selectedIndustry = industryFilters.find(filter => filter.value === industry)?.label;
   const matches = source.filter(resource => {
     const text = searchable(`${resource.gradientTitle} ${resource.title} ${resource.description} ${resource.category} ${resource.industry ?? ''} ${resource.format}`);
@@ -75,7 +75,7 @@ export function ResearchListing({ collection }: { collection?: 'whitepapers' | '
     <div className="cp-inner">
       <div className={styles.libraryHeading}>
         <h2 id="research-library-title">Explore the {collectionLabel}.</h2>
-        <p>{collection === 'whitepapers' ? 'Deeper perspectives on connected evidence and changing risk.' : isIndustryLibrary ? 'Find your subsegment. Understand the evidence, the workflow and the opportunity.' : 'Reports, whitepapers, and guides with evidence you can inspect.'}</p>
+        <p>{collection === 'whitepapers' ? 'Ten research papers, with methods, results, and supporting evidence.' : isIndustryLibrary ? 'Find your subsegment. Understand the evidence, the workflow and the opportunity.' : 'Reports, whitepapers, and guides with evidence you can inspect.'}</p>
       </div>
       {isIndustryLibrary && <div className={styles.industryFilters} role="group" aria-label="Industry groups">
         {industryFilters.map(filter => <button key={filter.value} type="button" aria-pressed={industry === filter.value} aria-controls="research-results" onClick={() => update(category, query, true, filter.value)}>{filter.label}<span>{filter.value === 'all' ? industryGuides.length : industryGuides.filter(guide => guide.industry === filter.label).length}</span></button>)}
@@ -104,14 +104,14 @@ export function ResearchListing({ collection }: { collection?: 'whitepapers' | '
       </div>
       <div id="research-results" className={styles.results}>
         {matches.map(resource => {
-          const title = `${'gradientTitle' in resource ? resource.gradientTitle + ' ' : ''}${resource.title}`;
+          const title = `${resource.gradientTitle} ${resource.title}`.trim();
           return <article key={resource.image} className={styles.card}>
-            <div className={styles.cardArt}><Image src={`/images/resources/${resource.image}.svg`} alt={`Amlok research book: ${title}`} width={1200} height={650} sizes="(max-width: 767px) 100vw, 264px"/></div>
+            <a className={styles.cardArt} href={resource.href} aria-label={`Read ${title}`}><Image src={`/images/resources/${resource.image}.svg`} alt={`Amlok research book: ${title}`} width={1200} height={650} sizes="(max-width: 767px) 100vw, 264px"/></a>
             <div className={styles.cardCopy}>
               <div className={styles.tags}><span>{resource.format}</span><i aria-hidden="true"/><span>{isIndustryLibrary ? resource.industry : resource.category}</span></div>
               <h3><a href={resource.href}>{title}</a></h3>
               <p>{resource.description}</p>
-              <span className={styles.preview} id={`research-status-${resource.image}`}><BrandText>{`${resource.readMinutes} min read · Amlok`}</BrandText></span>
+              <span className={styles.preview} id={`research-status-${resource.image}`}><BrandText>{resource.researchPeriod ? `Research period: ${resource.researchPeriod} · Amlok` : `${resource.readMinutes} min read · Amlok`}</BrandText></span>
               <div className={styles.cardActions}><ResearchAction resource={resource} availabilityId={`research-status-${resource.image}`}/></div>
             </div>
           </article>;
