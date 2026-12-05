@@ -1,5 +1,6 @@
 'use client';
 import { PageActions } from './page-actions';
+import { BookingLink } from './booking-link';
 import { HomeFaq } from './home-faq';
 import { HomeFeaturedResources } from './home-featured-resources';
 import { HomeConnect } from './home-connect';
@@ -342,37 +343,21 @@ function FeaturesIntegrationsSection() {
 }
 
 export function HomeHero() {
-  return <main className="home-page" id="top">
+  return <main className="home-page home-skyline-page" id="top">
     <SiteHeader isHome />
 
-    <section className="home-hero is-content-only" aria-labelledby="home-title">
-      <div className="home-atmosphere" aria-hidden="true"><div className="home-monitoring-wash" /></div>
-      <div className="home-copy">
-        <span className="home-kicker"><span />RISK IS A MOVIE, NOT A PHOTO</span>
-        <h1 id="home-title"><span className="home-headline">Infrastructure for<br />risk intelligence</span></h1>
-        <p className="home-description"><span className="home-description-line">We <strong>make risk move at the speed of capital</strong> by deploying <strong>specialized AI agents that work across the credit lifecycle:</strong></span>{' '}<span className="home-description-line">underwriting opportunities, monitoring deployed capital, simulating portfolio decisions, and acting as risk changes.</span></p>
-        <div className="home-partners" aria-label="Backed by">
-          <span className="home-partners-label">BACKED BY</span>
-          <div className="home-partner-logos">
-            <img className="home-partner-logo home-partner-lvlup" src="/images/partners/lvlup-ventures.png" alt="LvlUp Ventures" width={380} height={38} />
-            <img className="home-partner-logo home-partner-cla" src="/images/partners/cla-lenders.png" alt="Canadian Lenders Association" />
-            <img className="home-partner-logo home-partner-nvidia" src="/images/partners/nvidia-inception-white.svg" alt="NVIDIA Inception Program" />
-          </div>
-        </div>
-        <PageActions className="home-hero-actions" primaryClassName="home-hero-button home-hero-button-primary" secondaryClassName="home-hero-button home-hero-button-secondary"/>
+    <section className="skyline-hero" aria-labelledby="home-title">
+      <picture className="skyline-hero-image" aria-hidden="true">
+        <source media="(max-width: 767px)" srcSet="/images/hero/toronto-financial-district-mobile.jpg" />
+        <img src="/images/hero/toronto-financial-district.jpg" alt="" width={2400} height={3200} fetchPriority="high" />
+      </picture>
+      <div className="skyline-hero-content">
+        <h1 id="home-title">Infrastructure for<br />risk intelligence</h1>
+        <p className="skyline-hero-description">Powering confidence in every capital decision.</p>
+        <BookingLink className="skyline-hero-cta">Talk to us <ArrowUpRight size={18} aria-hidden="true" /></BookingLink>
       </div>
-
-      {/* Temporarily hidden; retain the video block for restoration. */}
-      {/* <figure className="home-hero-video" aria-label="Amlok overview video placeholder">
-        <figcaption className="home-hero-video-content">
-          <span className="home-hero-video-play" aria-hidden="true"><Play size={28} fill="currentColor" strokeWidth={1.5}/></span>
-          <span className="home-hero-video-label">Video placeholder</span>
-        </figcaption>
-      </figure> */}
-      <div className="home-hero-validation" aria-label="Retrospective model validation">
-        <div className="home-hero-validation-heading">
-          <p>Models retrospectively validated on 275,019 deals from</p>
-        </div>
+      <div className="skyline-validation" aria-label="Retrospective model validation">
+        <p>Models retrospectively validated on 275,019 deals from</p>
         <ResearchInstitutionLogos />
       </div>
     </section>

@@ -25,6 +25,7 @@ import './site-footer.css';
 import './home-faq.css';
 import './mobile-system.css';
 import './desktop-spacing.css';
+import './home-skyline.css';
 import { SiteFooter } from '@/components/site-footer';
 import { BookingEmbed } from '@/components/booking-embed';
 import { tokensCSS } from '@/lib/brand';

@@ -109,3 +109,9 @@ Investigation / professional reviewing records
 Asset: public/images/workflow-investigate-review.avif
 Photographer: Anastassia Anufrieva (@antoie)
 Source: https://unsplash.com/photos/a-woman-sitting-at-a-table-reading-a-paper-ecHGTPfjNfA
+
+Homepage / Toronto financial district
+Assets: public/images/hero/toronto-financial-district.jpg and toronto-financial-district-mobile.jpg
+Source: https://www.pexels.com/photo/a-low-angle-shot-of-a-buildings-in-the-city-11258442/
+License: Pexels License — https://www.pexels.com/license/
+Responsive crops and blue color treatment applied in CSS.
