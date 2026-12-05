@@ -9,7 +9,6 @@ import { useEffect, useRef, useState } from 'react';
 import { Activity, ArrowUpRight, Building2, Check, ChevronDown, CircleAlert, Gauge, Globe, Layers, Play, ShieldCheck, WalletCards, X } from 'lucide-react';
 import { HomePricing } from './home-pricing';
 import { HomeUseCases } from './home-use-cases';
-import { HomeRiskGaps } from './home-risk-gaps';
 import { HomeRiskComparison } from './home-risk-comparison';
 import { HomeSecurity } from './home-security';
 import { HomeCaseStudies } from './case-study-library';
@@ -404,8 +403,6 @@ export function HomeHero() {
         </div>
       </div>
     </section>
-
-    <HomeRiskGaps />
 
     <section className="home-platform-section" id="platform" aria-labelledby="home-platform-title">
       <div className="home-platform-inner">

@@ -3,13 +3,13 @@
    Footer image filters must not escape into the navigation's paint layer. */
 .home-page { z-index:1; }
 .site-footer { position:relative; z-index:0; isolation:isolate; }
-.home-page .home-header .home-header-cta {
-  background:var(--gradient-hero);
-  border-color:transparent;
-  color:var(--on-brand);
+.home-page .home-header:not(.is-scrolled) .home-header-cta {
+  background:#fff;
+  border-color:#fff;
+  color:#10255c;
 }
-.home-page .home-header .home-header-cta:hover { filter:brightness(1.1); }
-.home-page .home-header:not(.is-scrolled) .home-header-cta { border-color:var(--on-brand-line); }
+.home-page .home-header:not(.is-scrolled) .home-header-cta:hover { background:#e8eeff; border-color:#e8eeff; color:#143ed0; filter:none; }
+
 .home-page .home-search-layer {
   background:color-mix(in srgb,var(--ink) 8%,transparent);
   -webkit-backdrop-filter:blur(28px) saturate(1.15);

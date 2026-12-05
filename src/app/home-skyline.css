@@ -1,5 +1,14 @@
 /* Homepage photography treatment; scoped to preserve shared page layouts. */
-.home-skyline-page { --hero-gutter:clamp(20px,3vw,72px); --home-header-height:56px; --home-header-offset:56px; }
+/* Share the header gutters across homepage content and its footer only. */
+.home-skyline-page,
+.home-skyline-page ~ .site-footer {
+  --hero-gutter:clamp(20px,3vw,72px);
+  --site-gutter:var(--hero-gutter);
+  --site-content-width:calc(100vw - 2 * var(--site-gutter));
+}
+.home-skyline-page { --home-header-height:56px; --home-header-offset:56px; }
+.home-skyline-page .home-faq-inner { width:var(--site-content-width); }
+.home-skyline-page .home-faq-list { max-width:none; }
 .home-skyline-page .home-header { height:56px; min-height:56px; padding-inline:var(--hero-gutter); gap:22px; }
 .home-skyline-page .home-header .wordmark { font-size:24px; gap:6px; }
 .home-skyline-page .home-header .wordmark>svg { width:26px; height:26px; }
